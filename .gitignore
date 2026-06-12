@@ -1,0 +1,11 @@
+*.pt
+*.pth
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+*.xlsx
+*.tsv
+*.csv
+submission_*.csv
